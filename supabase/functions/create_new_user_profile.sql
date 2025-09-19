@@ -1,0 +1,2 @@
+-- Function: create_new_user_profile
+-- Place the SQL we used to refresh the trigger here.
